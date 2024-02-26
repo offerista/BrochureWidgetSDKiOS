@@ -30,11 +30,11 @@ let package = Package(
            path: "OfferistaBrochureWidgetTarget"
        ),
        .binaryTarget(name: "OfferistaBrochureWidget",
-                     url: "https://github.com/OfferistaSDK/iOS/releases/download/4.0.0-spm-beta.1/OfferistaBrochureWidget-spm.xcframework.zip",
-                     checksum: "edd776ed5116379783e3037f598ae07b19b4bc57b743621d6425f32ccff83fd5"),
+                     url: "https://github.com/offerista/BrochureWidgetSDKiOS/releases/download/4.0.0-spm-beta.1/OfferistaBrochureWidget.xcframework.zip",
+                     checksum: "5fbaa5a47cd7ed720a9154d8440a73348f1cca88a51f8072d3314956c846d350"),
        .binaryTarget(name: "SDWebImage",
-                     url: "https://github.com/OfferistaSDK/iOS/releases/download/4.0.0-spm-beta.1/SDWebImage.xcframework.zip",
-                     checksum: "2a251af28795e088428640155a960ce3c48a3718e9ed9c432750183fc3ad6b15")
+                     url: "https://github.com/offerista/BrochureWidgetSDKiOS/releases/download/4.0.0-spm-beta.1/SDWebImage.xcframework.zip",
+                     checksum: "60cc3b20d368caa10db6e9efe26e44e078c7182c70de6925de5df8b4d34a1aba")
     ]
 )
 

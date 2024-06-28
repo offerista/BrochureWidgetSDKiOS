@@ -17,14 +17,14 @@ let package = Package(
         // Targets are the basic building blocks of a package. A target can define a module or a test suite.
         // Targets can depend on other targets in this package, and on products in packages this package depends on.
        .binaryTarget(name: "OfferistaBrochureWidget",
-                     url: "https://github.com/offerista/BrochureWidgetSDKiOS/releases/download/6.0.0/OfferistaBrochureWidget.xcframework.zip",
-                     checksum: "e307c15188ade097eea8bd529a2340e473deccd1dbc1c520ca858515f90c8bc9"),
+                     url: "https://github.com/offerista/BrochureWidgetSDKiOS/releases/download/6.1.0/OfferistaBrochureWidget.xcframework.zip",
+                     checksum: "b740f7dfdb51499f50d31fb38282f111ba02865b6b0a6f76a6c1635867ead4f9"),
        .binaryTarget(name: "SDWebImage",
-                     url: "https://github.com/offerista/BrochureWidgetSDKiOS/releases/download/6.0.0/SDWebImage.xcframework.zip",
-                     checksum: "40f35f245a15aa97a10c38ccee98f6d70252d61a3f8448ae416b94ce30d80afe"),
+                     url: "https://github.com/offerista/BrochureWidgetSDKiOS/releases/download/6.1.0/SDWebImage.xcframework.zip",
+                     checksum: "27d5dd7da3cfae751ef95e7de6b0622620a2582b915addb6c7112b741f9a8a8f"),
        .binaryTarget(name: "PromiseKit",
-                     url: "https://github.com/offerista/BrochureWidgetSDKiOS/releases/download/6.0.0/PromiseKit.xcframework.zip",
-                     checksum: "817d93bffde7a4e5d49d4b0acbd778cb2b6b289875e107f502e7d97468d75a42")
+                     url: "https://github.com/offerista/BrochureWidgetSDKiOS/releases/download/6.1.0/PromiseKit.xcframework.zip",
+                     checksum: "749d5d82dda561207d995005329c3be0b7a98f73a298895be795e10a94b96eb4")
     ]
 )
 

@@ -17,10 +17,10 @@ let package = Package(
         // Targets are the basic building blocks of a package. A target can define a module or a test suite.
         // Targets can depend on other targets in this package, and on products in packages this package depends on.
        .binaryTarget(name: "OfferistaBrochureWidget",
-                     url: "https://gitlab.offerista.com/-/project/453/uploads/f29ba188bf3525335ff18f0fd15188b1/OfferistaBrochureWidget.xcframework.zip",
+                     url: "https://github.com/offerista/BrochureWidgetSDKiOS/releases/download/8.0.0-pre/OfferistaBrochureWidget.xcframework.zip",
                      checksum: "caf2ce9252204afa503c7e6fe685585a0ba917f67f6ecf32a50f400ee6f853a9"),
        .binaryTarget(name: "SDWebImage",
-                     url: "https://gitlab.offerista.com/-/project/453/uploads/3dce7efa645de46f415ade51edfd1cb4/OfferistaBrochureWidget.xcframework.zip",
+                     url: "https://github.com/offerista/BrochureWidgetSDKiOS/releases/download/8.0.0-pre/SDWebImage.xcframework.zip",
                      checksum: "e70461c3270c89c834da39c2fdf449342a46deaf42ae9415e140a7f13ef6a5dc")
     ]
 )
